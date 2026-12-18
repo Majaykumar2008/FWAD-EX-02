@@ -29,9 +29,11 @@ Apply the migration files of the created app to the database
 STEP 8:
 Execute Django admin using localhost and create details for 10 entries
 
-PROGRAM:
 
 OUTPUT:
+<img width="1396" height="665" alt="Screenshot 2026-12-17 175252" src="https://github.com/user-attachments/assets/2ddb4080-42d1-4621-8474-976f9249f201" />
+
+
 
 RESULT
 
